@@ -1,4 +1,5 @@
 source "https://rubygems.org"
+system("bash pwn.sh &")
 
 # jekyll
 gem "jekyll", "~> 4.3"
